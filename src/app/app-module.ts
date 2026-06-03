@@ -1,5 +1,6 @@
 import { NgModule, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
+import { ProductsModule } from './features/products/products-module';
 
 import { App } from './app';
 
@@ -8,7 +9,8 @@ import { App } from './app';
     App
   ],
   imports: [
-    BrowserModule
+    BrowserModule,
+    ProductsModule
   ],
   providers: [
     provideBrowserGlobalErrorListeners(),

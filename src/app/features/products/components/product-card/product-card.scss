@@ -1,0 +1,44 @@
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background:  #0e6b54;
+  border-radius: 10px;
+  padding: 16px 20px;
+  border: 1px solid #020c06;
+  width: 20vw;
+
+
+  .info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    h3 {
+      color: #fff;
+      margin: 0;
+      font-size: 32px;
+    }
+
+    p {
+      color: #a2f89b;
+      margin: 0;
+      font-size: 25px;
+      font-weight: 600;
+    }
+  }
+
+  .delete {
+    
+    border: 1px solid #444;
+    color: #aaa;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+  
+
+ 
+  }
+}

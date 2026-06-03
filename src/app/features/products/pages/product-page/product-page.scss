@@ -1,0 +1,14 @@
+.page-container {
+  display: flex;
+  height: 100vh;
+  gap: 24px;
+  padding: 24px;
+
+  .left {
+    flex: 1;
+  }
+
+  .right {
+    width: 350px;
+  }
+}

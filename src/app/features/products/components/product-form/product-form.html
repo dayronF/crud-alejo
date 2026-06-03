@@ -1,0 +1,18 @@
+<div class="form-container">
+  <h2>Crear Producto</h2>
+
+  <div class="form-group">
+    <label>Nombre</label>
+    <input type="text" [value]="nombre" (input)="nombre = $any($event.target).value" placeholder="Nombre del producto" />
+  </div>
+
+  <div class="form-group">
+    <label>Precio</label>
+    <input type="number" [value]="precio" (input)="precio = $any($event.target).valueAsNumber || ($any($event.target).value && +$any($event.target).value)" placeholder="0" />
+  </div>
+
+  <button 
+    [disabled]="!nombre || !precio || precio <= 0"
+    (click)="crear()">
+    Crear
+  </button>
